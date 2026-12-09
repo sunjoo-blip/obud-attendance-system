@@ -8,13 +8,8 @@
   --background-end-rgb: 255, 255, 255;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --foreground-rgb: 255, 255, 255;
-    --background-start-rgb: 0, 0, 0;
-    --background-end-rgb: 0, 0, 0;
-  }
-}
+/* 이 앱은 흰 배경 카드 기반의 라이트 전용 디자인이므로
+   OS 다크모드에서도 글자색/배경을 라이트모드로 고정한다. */
 
 body {
   color: rgb(var(--foreground-rgb));
