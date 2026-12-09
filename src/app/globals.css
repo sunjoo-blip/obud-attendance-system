@@ -29,6 +29,21 @@ body {
 /* React Big Calendar 스타일 커스터마이징 */
 .rbc-calendar {
   font-family: inherit;
+  /* 라이트/다크모드 상관없이 달력 글자는 항상 검정 계열로 고정 */
+  color: #1f2937;
+}
+
+/* 날짜 숫자 */
+.rbc-date-cell,
+.rbc-date-cell .rbc-button-link,
+.rbc-header {
+  color: #1f2937;
+}
+
+/* 이번 달이 아닌 날짜(앞뒤 달)는 흐린 회색 */
+.rbc-off-range .rbc-button-link,
+.rbc-off-range-bg {
+  color: #9ca3af;
 }
 
 .rbc-event {
