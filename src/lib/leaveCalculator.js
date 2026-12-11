@@ -43,9 +43,9 @@ export function calculateEndTime(startTime) {
   const endHours = hours + 2;
   const endMinutes = minutes;
 
-  // 18:00 초과 방지
-  if (endHours > 18 || (endHours === 18 && endMinutes > 0)) {
-    return '18:00';
+  // 19:00 초과 방지 (19:00 퇴근 가능, 17:00 반반차 → 19:00 종료)
+  if (endHours > 19 || (endHours === 19 && endMinutes > 0)) {
+    return '19:00';
   }
 
   return `${String(endHours).padStart(2, '0')}:${String(endMinutes).padStart(2, '0')}`;
